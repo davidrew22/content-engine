@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Frame Lab · Format Scout</title>
+  <link rel="stylesheet" href="/lab.css">
+  <script defer src="/frame-file.js"></script>
+  <script defer src="/lab.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg aria-hidden="true" width="33" height="33" viewBox="0 0 40 40">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#c2fb65"/>
+          <g fill="none" stroke="#152019" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 25 20 10l10 15-10-5z"/><path d="m13 30 7-4 7 4"/>
+          </g>
+        </svg>
+        Format Scout
+      </div>
+      <a id="back" href="http://127.0.0.1:8765/">← Dashboard</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="line intro">
+      <div>
+        <h1>Frame Lab</h1>
+        <p>Inspect visual timing and turn a reference into a shot list. Audio is excluded.</p>
+      </div>
+      <div class="tools">
+        <input id="file" type="file" accept=".mp4,video/mp4" hidden>
+        <button id="choose" class="outline" aria-describedby="limits">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 16V3m-6 6 6-6 6 6M4 15v5h16v-5"/>
+          </svg>
+          Inspect local MP4
+        </button>
+        <button id="export" class="dark" disabled>Save analysis</button>
+      </div>
+    </div>
+    <p id="limits">Local files stay in this tab. Use a standard H.264 MP4 up to 3 minutes and 240 MiB.</p>
+    <div id="notice" role="status" hidden></div>
+    <nav id="clips" aria-label="Reference videos"></nav>
+    <div id="local" class="line" hidden>
+      <div><strong id="filename"></strong><p id="progressText" role="status"></p></div>
+      <progress id="progress" value="0" max="1" aria-label="Video inspection"></progress>
+      <button id="reset" class="outline">Back to references</button>
+    </div>
+    <div id="waiting" class="card" role="status">
+      <h2 id="stateTitle">Checking references…</h2>
+      <p id="stateInfo"></p>
+      <button id="retry" class="outline" hidden>Try again</button>
+    </div>
+    <section id="workspace" hidden>
+      <article class="card viewer" aria-label="Frame inspector">
+        <div class="line toolbar">
+          <strong id="source"></strong>
+          <a id="original" target="_blank" rel="noopener noreferrer" hidden>Open post ↗</a>
+        </div>
+        <div class="stage">
+          <img id="still" alt="">
+          <output id="stamp"></output>
+        </div>
+        <div class="controls">
+          <div class="line">
+            <button id="prev" aria-label="Previous sample">‹</button>
+            <strong id="position"></strong>
+            <button id="next" aria-label="Next sample">›</button>
+          </div>
+          <input type="range" id="scrub" min="0" value="0" step="1" aria-label="Select timeline sample">
+          <div id="strip" aria-label="Timestamped samples"></div>
+          <div id="stepper" class="line" hidden>
+            <button id="minus" aria-label="Previous frame">−1</button>
+            <label>Frame <input id="frame" type="number" min="1" step="1"> <span id="frameCount"></span></label>
+            <button id="plus" aria-label="Next frame">+1</button>
+          </div>
+          <p id="inspection" role="status"></p>
+        </div>
+      </article>
+      <div id="notes">
+        <section class="card overview">
+          <div class="line"><small id="method"></small><span id="reach"></span></div>
+          <h2 id="title"></h2>
+          <p id="summary"></p>
+          <dl id="metrics"></dl>
+          <p id="basis"></p>
+        </section>
+        <section id="review" class="card" hidden>
+          <h2>Visual breakdown</h2>
+          <p id="beatHint"></p>
+          <div id="beats"></div>
+        </section>
+        <section id="plan" class="card" hidden>
+          <div class="line"><h2>Scorcery shot plan</h2><button id="copy" class="dark">Copy plan</button></div>
+          <blockquote id="hook"></blockquote>
+          <ol id="shots"></ol>
+          <p id="test"></p>
+          <textarea id="fallback" rows="6" readonly aria-label="Shot plan to copy" hidden></textarea>
+        </section>
+        <section id="motion" class="card" hidden>
+          <h2>Visual changes</h2>
+          <p id="motionHint"></p>
+          <canvas id="chart" width="1050" height="130" aria-label="Visual differences over time"></canvas>
+          <div id="changes"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

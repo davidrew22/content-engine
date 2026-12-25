@@ -1,0 +1,4 @@
+interface:
+  display_name: "Format Scout"
+  short_description: "Find small creators and test underserved video formats"
+  default_prompt: "Use $format-scout to research repeatable video formats for my product."

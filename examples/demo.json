@@ -1,0 +1,17 @@
+[
+  {
+    "platform": "TikTok",
+    "account": "example",
+    "followers": 1400,
+    "posts": [
+      ["101", "15K", "Guess the score", "Score challenge"],
+      ["102", "410", "Patch notes", "Feature update"],
+      ["103", "32K", "Beat my score", "Score challenge"],
+      ["104", "790", "Timer update", "Feature update"],
+      ["105", "17K", "One move left", "Score challenge"],
+      ["106", "240", "New colors", "Feature update"],
+      ["107", "3K", "Try this level", "Score challenge"],
+      ["108", "350", "New controls", "Feature update"]
+    ]
+  }
+]

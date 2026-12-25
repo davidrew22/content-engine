@@ -1,0 +1,77 @@
+{
+  "duration": 8,
+  "brand": "YOUR GAME",
+  "beats": [
+    {
+      "start": 0,
+      "end": 1.57,
+      "text": "I HAD ONE JOB",
+      "color": "#ffde74"
+    },
+    {
+      "start": 1.57,
+      "end": 2.33,
+      "text": "I CAN FIX THIS.",
+      "color": "#ffffff"
+    },
+    {
+      "start": 2.33,
+      "end": 3.73,
+      "text": "ONE LAST TRY",
+      "color": "#d5b7ff"
+    },
+    {
+      "start": 3.73,
+      "end": 4.9,
+      "text": "WAIT FOR IT...",
+      "color": "#ffffff"
+    },
+    {
+      "start": 4.9,
+      "end": 6.33,
+      "text": "THAT WORKED?!",
+      "color": "#8af2cc"
+    },
+    {
+      "start": 6.33,
+      "end": 8,
+      "text": "BEAT MY SCORE",
+      "color": "#ffde74"
+    }
+  ],
+  "effects": [
+    {
+      "file": "reveal.wav",
+      "at": 0.53
+    },
+    {
+      "file": "scratch.wav",
+      "at": 1.57
+    },
+    {
+      "file": "typing.wav",
+      "at": 2.33
+    },
+    {
+      "file": "spell.wav",
+      "at": 3.73
+    },
+    {
+      "file": "pop.wav",
+      "at": 4.9
+    },
+    {
+      "file": "reaction.wav",
+      "at": 5.2
+    },
+    {
+      "file": "callback.wav",
+      "at": 6.33
+    },
+    {
+      "file": "score.wav",
+      "at": 6.78,
+      "gain_db": -4
+    }
+  ]
+}

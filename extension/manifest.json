@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Format Scout • Social research",
+  "description": "Collect public profile metrics during scans started in the local Format Scout dashboard.",
+  "version": "1.1.0",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.tiktok.com/*",
+    "https://www.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1/*"
+      ],
+      "js": [
+        "bridge.js"
+      ]
+    }
+  ]
+}

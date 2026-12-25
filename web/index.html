@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Format Scout</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <aside id="side">
+      <div class="brand"><img src="/logo.svg" alt="" />Format Scout</div>
+      <button id="new" class="primary"><i data-icon="plus"></i>New scan</button>
+      <small>Workspace</small>
+      <nav id="nav"></nav>
+      <small>Recent scans</small>
+      <div id="history"></div>
+      <div class="bottom">
+        <button id="connect">
+          <i data-icon="plug"></i>Connections<span id="signal"></span>
+        </button>
+        <button id="guide"><i data-icon="help"></i>How it works</button>
+        <div class="user">
+          <b>FS</b>
+          <div>Local workspace<em>Saved on this device</em></div>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <button
+          id="menu"
+          class="square"
+          aria-label="Open navigation"
+          data-icon="menu"
+        ></button>
+        <div id="crumb">Overview</div>
+        <div class="spacer"></div>
+        <button id="settings" class="soft">
+          <i data-icon="sliders"></i>Scan settings
+        </button>
+        <button id="export" class="outline">
+          <i data-icon="download"></i>Export CSV
+        </button>
+      </header>
+      <div class="wrap">
+        <form id="scan">
+          <i data-icon="link"></i
+          ><input
+            aria-label="App URL"
+            id="url"
+            autocomplete="url"
+            placeholder="Paste any app or website URL to research…"
+            required
+            maxlength="1800"
+          />
+          <button class="primary" id="submit">
+            <i data-icon="scan"></i>Run scan
+          </button>
+        </form>
+        <div id="message" role="status"></div>
+        <div id="result"></div>
+      </div>
+    </main>
+    <dialog id="modal">
+      <div class="dialogtop">
+        <h2 id="dialogTitle"></h2>
+        <button
+          class="square"
+          aria-label="Close"
+          id="close"
+          data-icon="close"
+        ></button>
+      </div>
+      <div id="dialogBody"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
